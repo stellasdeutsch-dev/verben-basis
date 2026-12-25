@@ -837,6 +837,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 @media (min-width:900px){.chips{flex-wrap:wrap}}
 @media (min-width:900px){#s-game .tt{font-size:clamp(70px,7vw,92px)}}
 @media (min-width:760px){.hero{overflow:clip}}
+/* edges */
+/* the strike covers the whole phrase: a non-scaling stroke is longer than its path length */
+.ln .bad path{stroke-dasharray:1.7 3;stroke-dashoffset:1.7}
+.ln.go .bad path{stroke-dashoffset:0}
+@media (max-width:759px){.big-word{font-size:clamp(46px,16.4vw,120px)}.scrib .hand{white-space:nowrap}}
+@media (max-width:374px){
+  .hero .cta-row{flex-wrap:wrap}.hero .cta-row .btn{flex:1 0 100%}
+  .scrib{margin-left:14%}.scrib .hand{font-size:.86em}
+  .big-word{font-size:14.6vw}.sheet .stk{width:68px;height:68px}
+}
+@media (min-width:560px) and (max-width:899px){.note{max-width:460px}.scrib{margin-left:22%}.big-word{font-size:clamp(90px,16.4vw,130px)}}
+/* edges end */
 </style>
 </head>
 <body>
